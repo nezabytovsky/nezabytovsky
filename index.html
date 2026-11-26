@@ -1,16 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="page-home">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>VFX ARTIST — Portfolio</title>
+  <script>
+    // Decide before the first paint so returning visitors never see hidden text.
+    try {
+      const introKey = 'vfx-home-intro-seen';
+      const seenIntro = localStorage.getItem(introKey) === '1';
+      localStorage.setItem(introKey, '1');
+      if (!seenIntro && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('home-first-visit');
+      }
+    } catch { /* Show the content immediately when storage is unavailable. */ }
+  </script>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <script type="module" crossorigin src="/assets/index-Cq8VYHCb.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/three.module-DsNDpfSU.js">
-  <link rel="modulepreload" crossorigin href="/assets/OrbitControls-U7xCsdp9.js">
-  <link rel="modulepreload" crossorigin href="/assets/UnrealBloomPass-BIn7hJwZ.js">
-  <link rel="modulepreload" crossorigin href="/assets/main-C4xTgmOD.js">
-  <link rel="stylesheet" crossorigin href="/assets/three-Do6qSWMD.css">
+  <script type="module" crossorigin src="/assets/index-CJ-F4pmE.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/three.module-DsoDCqP5.js">
+  <link rel="modulepreload" crossorigin href="/assets/OrbitControls-CH1VKOGJ.js">
+  <link rel="modulepreload" crossorigin href="/assets/UnrealBloomPass-DlToKD19.js">
+  <link rel="modulepreload" crossorigin href="/assets/main-Dk4GjAZM.js">
+  <link rel="stylesheet" crossorigin href="/assets/three-DCkpbufq.css">
 </head>
 <body>
   <div id="site-nav"></div>
@@ -18,12 +29,12 @@
   <div class="overlay">
     <!-- <h1 class="overlay-title">VFX ARTIST</h1> -->
     <p id="overlay-subtitle-1" class="overlay-subtitle">Interactive portfolio</p>
-    <p id="overlay-subtitle-2" class="overlay-subtitle">Alexander Nezabytovsky</p>
+    <h1 id="overlay-subtitle-2" class="overlay-subtitle">Alexander Nezabytovsky</h1>
     <div id="overlay-btn-group" class="btn-group">
       <!-- <a href="/particles.html" class="btn-ghost-pill">PARTICLES <span class="arrow">→</span></a>
       <a href="/shaders.html" class="btn-ghost-pill">SHADERS <span class="arrow">→</span></a>
       <a href="/projects.html" class="btn-ghost-pill">PORTFOLIO <span class="arrow">→</span></a> -->
-      <a href="/about.html" class="btn-ghost-pill">EXPLORE <span class="arrow">→</span></a>
+      <a href="/about.html" class="btn-ghost-pill">EXPLORE <svg class="arrow" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6" /></svg></a>
       <!-- <a href="/blog.html" class="btn-ghost-pill">BLOG <span class="arrow">→</span></a> -->
     </div>
   </div>
