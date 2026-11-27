@@ -5,19 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Shader Gallery — VFX Artist</title>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <script type="module" crossorigin src="/assets/shaders-hANK_wYQ.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/three.module-DsoDCqP5.js">
-  <link rel="modulepreload" crossorigin href="/assets/portfolio-bg-BAP0Bzli.js">
-  <link rel="modulepreload" crossorigin href="/assets/fence-BppXjYqn.js">
-  <link rel="modulepreload" crossorigin href="/assets/flow-y4fKvOOF.js">
-  <link rel="modulepreload" crossorigin href="/assets/flower-Fu8h5XRm.js">
-  <link rel="modulepreload" crossorigin href="/assets/fractal-DqEh2mYl.js">
-  <link rel="modulepreload" crossorigin href="/assets/grass-QYSiucLl.js">
-  <link rel="modulepreload" crossorigin href="/assets/lava-CCsI8fGR.js">
-  <link rel="modulepreload" crossorigin href="/assets/raymarch-B_b99bBn.js">
-  <link rel="modulepreload" crossorigin href="/assets/reaction-diffusion-45K_DXtw.js">
-  <link rel="modulepreload" crossorigin href="/assets/stone-Du5eIUIf.js">
-  <link rel="stylesheet" crossorigin href="/assets/three-DCkpbufq.css">
+  <script type="module" crossorigin src="/assets/shaders-DhCdqzqe.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/three.module-D3pqtAfj.js">
+  <link rel="modulepreload" crossorigin href="/assets/portfolio-bg-EtDc-u0M.js">
+  <link rel="modulepreload" crossorigin href="/assets/fence-Dc12Nju9.js">
+  <link rel="modulepreload" crossorigin href="/assets/flow-C9-1EcVj.js">
+  <link rel="modulepreload" crossorigin href="/assets/flower-OrCiDpKA.js">
+  <link rel="modulepreload" crossorigin href="/assets/fractal-B0EnhWwr.js">
+  <link rel="modulepreload" crossorigin href="/assets/grass-C7umZfO6.js">
+  <link rel="modulepreload" crossorigin href="/assets/lava-DwzfDp9I.js">
+  <link rel="modulepreload" crossorigin href="/assets/raymarch-DPmfMag8.js">
+  <link rel="modulepreload" crossorigin href="/assets/reaction-diffusion-a2mndsma.js">
+  <link rel="modulepreload" crossorigin href="/assets/stone-Bzn9j0Os.js">
+  <link rel="stylesheet" crossorigin href="/assets/three-B2fIK0ir.css">
 </head>
 <body style="overflow-y: auto; background: #050510;">
   <div id="site-nav"></div>
@@ -27,47 +27,47 @@
     <p style="font-family: var(--font-body); font-size: 13px; color: var(--on-primary-mute); letter-spacing: 0.32px; margin-bottom: var(--spacing-huge);">INTERACTIVE GLSL SHADERS — OPEN A SCENE AND TWEAK UNIFORMS IN REAL TIME</p>
   </div>
 
-  <div class="gallery-grid">
-    <div class="gallery-card">
+  <div class="fx-grid">
+    <a class="fx-card" href="/shader-lava.html">
       <canvas id="pv-la"></canvas>
-      <div class="gallery-card-body">
-        <div class="gallery-card-title">LAVA SHADER</div>
-        <div class="gallery-card-desc">Domain-warped FBM height field with crack glow &amp; subsurface</div>
-        <a href="/shader-lava.html" class="btn-ghost-pill">OPEN <span class="arrow">→</span></a>
+      <span class="fx-card-cta">OPEN →</span>
+      <div class="fx-card-overlay">
+        <div class="fx-card-title">LAVA SHADER</div>
+        <div class="fx-card-desc">Domain-warped FBM height field with crack glow &amp; subsurface</div>
       </div>
-    </div>
-    <div class="gallery-card">
+    </a>
+    <a class="fx-card" href="/shader-grass.html">
       <canvas id="pv-gr"></canvas>
-      <div class="gallery-card-body">
-        <div class="gallery-card-title">GRASS FIELD</div>
-        <div class="gallery-card-desc">Multi-layer blade SDF with wind animation</div>
-        <a href="/shader-grass.html" class="btn-ghost-pill">OPEN <span class="arrow">→</span></a>
+      <span class="fx-card-cta">OPEN →</span>
+      <div class="fx-card-overlay">
+        <div class="fx-card-title">GRASS FIELD</div>
+        <div class="fx-card-desc">Multi-layer blade SDF with wind animation</div>
       </div>
-    </div>
-    <div class="gallery-card">
+    </a>
+    <a class="fx-card" href="/shader-stone.html">
       <canvas id="pv-st"></canvas>
-      <div class="gallery-card-body">
-        <div class="gallery-card-title">STONE WALL</div>
-        <div class="gallery-card-desc">Voronoi cobblestone with bump &amp; specular</div>
-        <a href="/shader-stone.html" class="btn-ghost-pill">OPEN <span class="arrow">→</span></a>
+      <span class="fx-card-cta">OPEN →</span>
+      <div class="fx-card-overlay">
+        <div class="fx-card-title">STONE WALL</div>
+        <div class="fx-card-desc">Voronoi cobblestone with bump &amp; specular</div>
       </div>
-    </div>
-    <div class="gallery-card">
+    </a>
+    <a class="fx-card" href="/shader-fence.html">
       <canvas id="pv-fenc"></canvas>
-      <div class="gallery-card-body">
-        <div class="gallery-card-title">WOOD FENCE</div>
-        <div class="gallery-card-desc">Procedural boards with grain, cracks &amp; chevron joints</div>
-        <a href="/shader-fence.html" class="btn-ghost-pill">OPEN <span class="arrow">→</span></a>
+      <span class="fx-card-cta">OPEN →</span>
+      <div class="fx-card-overlay">
+        <div class="fx-card-title">WOOD FENCE</div>
+        <div class="fx-card-desc">Procedural boards with grain, cracks &amp; chevron joints</div>
       </div>
-    </div>
-    <div class="gallery-card">
+    </a>
+    <a class="fx-card" href="/shader-flow.html">
       <canvas id="pv-fl"></canvas>
-      <div class="gallery-card-body">
-        <div class="gallery-card-title">NOISE FLOW FIELD</div>
-        <div class="gallery-card-desc">GPU-accelerated particle flow through curl-noise — vertex shader</div>
-        <a href="/shader-flow.html" class="btn-ghost-pill">OPEN <span class="arrow">→</span></a>
+      <span class="fx-card-cta">OPEN →</span>
+      <div class="fx-card-overlay">
+        <div class="fx-card-title">NOISE FLOW FIELD</div>
+        <div class="fx-card-desc">GPU-accelerated particle flow through curl-noise — vertex shader</div>
       </div>
-    </div>
+    </a>
   </div>
 
 </body>
