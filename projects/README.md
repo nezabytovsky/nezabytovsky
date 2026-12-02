@@ -94,3 +94,23 @@ A specific clip can be linked as
 clip; unknown project ids leave the gallery visible. Closing the player clears
 its URL parameters. The original Unity exports can remain outside this repo;
 only prepared web files need to be copied into `public/projects/`.
+
+## Crystal Dome selection
+
+The `crystal-dome` card contains one overview and three complementary detail
+clips, all in 16:9. Original exports remain at
+`/Users/alexw/Documents/UnityProjects/VFX Portfolio/Videos/CrystalDome/FINAL/`;
+the three detail clips come from its `shots/` subfolder.
+
+| Clip | Original file | Used range | Cover time |
+| --- | --- | --- | --- |
+| Overview | `CrystalDome_final.mp4` | Full 17 s | 3 s |
+| Refraction | `refraction_detail_rise_16x9.mp4` | Full 6 s | 2.7 s |
+| Impact | `hit_close_right_16x9.mp4` | Full 7 s | 3 s |
+| Shatter | `break_close_16x9.mp4` | 0–3.8 s | 2.85 s |
+
+Web exports use the preparation script's H.264/AAC settings at 1280 × 720,
+preserving the source frame rate. Shatter uses the same settings with
+`-t 3.8` to remove the empty ending after the shards fall. The overview plays
+first and supplies the gallery cover; each detail is selected inside the same
+card. Direct link: `/projects.html?work=crystal-dome`.
