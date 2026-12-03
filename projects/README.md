@@ -47,6 +47,17 @@ To link directly to a work, use `/projects.html?work=<id>`, where `<id>` is its
 entry's unique id (for example, `shaders-reel-2026`). The link opens that work in
 the player; closing it returns to the gallery.
 
+## Custom gallery covers
+
+Set `cover: '/projects/my-custom-cover.jpg'` on any project to use a separate
+gallery image, including projects with several videos. A 4:3 image fits the
+card without cropping. `posterPosition` controls the crop for other ratios.
+The video's `poster` still appears in the player and clip selector; omitting
+`cover` preserves the default cover from the first video's poster or image.
+
+Living Ink uses `living-ink-cover.jpg`, a crop focused on the four cards from
+the source video at 20 seconds.
+
 ## Images and custom exports
 
 For an image use `type: 'image'` and `src: '/projects/image.jpg'`. Images open in
