@@ -1,6 +1,6 @@
 # Portfolio media
 
-The video gallery lives at `/projects.html`. Its display order and content come
+The video gallery lives at `/portfolio.html`. Its display order and content come
 from `src/projects-data.js`. There is no separate HTML card to maintain.
 
 ## Add a video
@@ -43,7 +43,7 @@ Only covers load in the gallery; video downloads begin when a visitor opens a
 work. Missing covers use a neutral fallback. The viewer provides native playback
 controls, Previous/Next, Escape to close, and keyboard focus restoration.
 
-To link directly to a work, use `/projects.html?work=<id>`, where `<id>` is its
+To link directly to a work, use `/portfolio.html?work=<id>`, where `<id>` is its
 entry's unique id (for example, `shaders-reel-2026`). The link opens that work in
 the player; closing it returns to the gallery.
 
@@ -101,7 +101,7 @@ Only the selected video loads, and switching releases the previous player.
 Single-video and image entries continue to use the original format.
 
 A specific clip can be linked as
-`/projects.html?work=honeycomb&clip=breakdown`. Unknown clip ids open the first
+`/portfolio.html?work=honeycomb&clip=breakdown`. Unknown clip ids open the first
 clip; unknown project ids leave the gallery visible. Closing the player clears
 its URL parameters. The original Unity exports can remain outside this repo;
 only prepared web files need to be copied into `public/projects/`.
@@ -124,4 +124,4 @@ Web exports use the preparation script's H.264/AAC settings at 1280 × 720,
 preserving the source frame rate. Shatter uses the same settings with
 `-t 3.8` to remove the empty ending after the shards fall. The overview plays
 first and supplies the gallery cover; each detail is selected inside the same
-card. Direct link: `/projects.html?work=crystal-dome`.
+card. Direct link: `/portfolio.html?work=crystal-dome`.
